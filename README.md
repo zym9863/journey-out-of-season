@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 错季之旅 - 智能旅游推荐平台
 
-## Getting Started
+一个基于Next.js构建的智能错季旅游推荐平台，帮助用户发现高性价比的错季旅行目的地。
 
-First, run the development server:
+## 🌟 核心功能
 
+### 1. 智能错季目的地推荐引擎
+- **智能推荐算法**: 根据用户输入的出行月份、预算范围和旅行偏好，智能推荐最优错季目的地
+- **综合评估体系**: 结合历史气候数据、旅游热度、价格走势等多维度数据
+- **错季指数**: 直观展示每个目的地的错季价值，包括价格优势和人流减少比例
+- **个性化筛选**: 支持多种旅行偏好选择，如自然风光、历史文化、美食体验等
+
+### 2. 旅行性价比可视化分析器
+- **价格对比图表**: 直观对比旺季与错季的机票、酒店、门票价格差异
+- **体验对比分析**: 展示拥挤程度、天气舒适度等体验指标对比
+- **节省统计**: 详细计算和展示错季出行可节省的具体金额和比例
+- **互动式图表**: 使用Recharts库提供丰富的数据可视化体验
+
+## 🚀 技术栈
+
+- **前端框架**: Next.js 15.3.3
+- **UI样式**: Tailwind CSS 4
+- **图标库**: Lucide React
+- **数据可视化**: Recharts
+- **开发语言**: TypeScript
+- **包管理**: npm
+
+## 📦 安装与运行
+
+### 环境要求
+- Node.js 18+
+- npm 或 yarn
+
+### 安装步骤
+
+1. 克隆项目
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <项目地址>
+cd journey-out-of-season
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. 安装依赖
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. 启动开发服务器
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. 打开浏览器访问 `http://localhost:3000`
 
-## Learn More
+### 构建生产版本
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 使用指南
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 智能推荐功能
+1. 选择出发城市
+2. 设置出行月份
+3. 选择预算范围
+4. 选择旅行偏好（可多选）
+5. 点击"智能推荐"获取结果
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 价值分析功能
+1. 切换到"价值分析"标签
+2. 选择感兴趣的目的地
+3. 查看详细的价格对比图表
+4. 分析旺季与错季的体验差异
 
-## Deploy on Vercel
+## 🎨 界面特色
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **渐变设计**: 采用蓝绿渐变色彩搭配，营造清新的视觉体验
+- **响应式布局**: 完美适配桌面端和移动端设备
+- **交互动画**: 流畅的过渡动画和悬停效果
+- **数据可视化**: 丰富的图表展示，让数据一目了然
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📊 数据说明
+
+当前版本使用模拟数据进行演示，包括：
+- 热门错季旅游目的地
+- 价格对比数据
+- 天气和体验指标
+- 实际应用中可接入真实的旅游数据API
+
+## 🔧 项目结构
+
+```
+journey-out-of-season/
+├── app/                    # Next.js App Router
+│   ├── api/               # API路由
+│   ├── globals.css        # 全局样式
+│   ├── layout.tsx         # 根布局
+│   └── page.tsx           # 首页
+├── components/            # React组件
+│   ├── RecommendationEngine.tsx  # 推荐引擎
+│   └── ValueVisualizer.tsx       # 价值分析器
+├── public/               # 静态资源
+└── package.json          # 项目配置
+```
+
+## 🌍 功能亮点
+
+### 智能推荐算法
+- 基于多维度数据分析的推荐引擎
+- 个性化偏好匹配
+- 实时价格和热度评估
+
+### 数据可视化
+- 柱状图：价格对比分析
+- 饼图：费用构成展示
+- 指标卡片：关键数据突出显示
+
+### 用户体验
+- 直观的错季指数显示
+- 详细的节省金额计算
+- 丰富的目的地信息展示
+
+## 🚧 后续开发计划
+
+- [ ] 接入真实旅游数据API
+- [ ] 添加用户账户和偏好保存
+- [ ] 增加更多目的地数据
+- [ ] 支持多语言国际化
+- [ ] 添加移动端原生应用
+- [ ] 集成在线预订功能
+
+## 🤝 贡献指南
+
+欢迎提交Issue和Pull Request来改进项目！
+
+## 📄 许可证
+
+MIT License
+
+---
+
+**错季之旅** - 发现旅行的价值洼地，享受高性价比的旅行体验！
