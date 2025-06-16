@@ -1,3 +1,8 @@
+**🌐 语言版本 / Language Versions**
+- [中文](README.md) | [English](README_EN.md)
+
+---
+
 # 错季之旅 - 智能旅游推荐平台
 
 一个基于Next.js构建的智能错季旅游推荐平台，帮助用户发现高性价比的错季旅行目的地。
@@ -35,7 +40,7 @@
 
 1. 克隆项目
 ```bash
-git clone <项目地址>
+git clone https://github.com/zym9863/journey-out-of-season.git
 cd journey-out-of-season
 ```
 
